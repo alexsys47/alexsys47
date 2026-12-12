@@ -1,30 +1,25 @@
-# Software Quality & Code Review
+# Aleksei Shumkin | AI Reliability & Python Automation
 
-Independent software quality services — pilot in preparation.
+I build tools that help teams verify AI-generated changes and catch regressions before release. Based in Chile and available for remote contract work. I prefer to start with a short written brief.
 
-## Service catalog
+## Featured project: Patch Regression Check
 
-| Service | Proposed deliverable |
-| --- | --- |
-| Code review & bug diagnosis | Prioritized findings, reproducible examples and repair recommendations |
-| Code improvement | Reviewed patch, explanation and regression tests |
-| Validation & quality assessment | Reproducible checks, quality report and limitations |
-| Test development | Unit tests, edge cases and coverage gaps |
-| Automation & troubleshooting | Scoped scripts, configuration review and verification instructions |
-| Technical research | Comparison of solutions, evidence and implementation plan |
+[Open the free browser demo](https://alexsys47.github.io/patch-regression-check/) · [View the source and run the examples](https://github.com/alexsys47/patch-regression-check)
 
-## How requests will work
+Compare baseline and candidate test reports to spot new failures, missing or skipped tests, and slowdowns. The browser tool processes input locally. The repository includes synthetic examples and a Python command-line tool for comparing JUnit reports.
 
-1. Submit a short description of your problem, language, expected result and acceptance criteria through the request channel once it is enabled.
-2. Receive a scope and fixed quote before any paid work begins.
-3. After agreement, the task is processed in an isolated environment, checked and delivered with instructions and test evidence where applicable.
+If the tool helps, [star the repository](https://github.com/alexsys47/patch-regression-check). If something is missing, open an issue with a small synthetic example.
 
-**Pilot status:** request intake and payment processing are not yet enabled. The catalog describes intended services; availability and scope will be confirmed per request. No payment is requested at this stage.
+## Hire me for a fixed-scope review
 
-## Privacy and responsible use
+- **AI-generated patches:** review a proposed change, identify regressions, and supply reproducible test cases and repair recommendations.
+- **Agent workflow reliability:** design and test recovery after interruptions, with checks for lost tasks, duplicate actions and incorrect completion.
+- **Python and test automation:** build focused checks, compare CI runs and document how to reproduce the result.
 
-Do not post credentials, personal data, private source code or confidential information publicly. Only submit code you are authorized to share. Confidential materials require an agreed private channel. No unsolicited access to third-party systems or repositories.
+[Request a review](https://github.com/alexsys47/patch-regression-check/issues/new?template=review-request.yml) for a public, non-confidential brief, or [message me on LinkedIn](https://www.linkedin.com/in/aleksei-shumkin-6a1692339/) to discuss a private engagement. Include the expected result and how you would verify it. Scope, fixed quote and payment terms are agreed before work starts.
 
-## Услуги на русском
+Do not post private code, credentials, customer data or internal logs in public issues.
 
-Проверка и исправление кода, диагностика ошибок, оценка качества, тестирование, автоматизация и технические исследования. Стоимость и объём согласуются заранее. Приём заявок и оплата пока готовятся; не размещайте конфиденциальные материалы публично.
+## По-русски
+
+Проверяю изменения, написанные ИИ, и помогаю находить регрессии и сбои в автоматизации. Работаю удалённо по контракту. Для начала достаточно короткого письменного ТЗ без закрытых данных.
